@@ -3,9 +3,9 @@ Branch name: [spidev_example](https://github.com/imrickysu/linux-xlnx/tree/spide
 Based on: XLNX_3.8 of official branch
 
 ## Modified files
-- device tree: `arch/arm/boot/dts/zynq-zc706.dts`
-- defconfig: `arch/arm/configs/xilinx_zynq_spi_defconfig`
-- spidev_test.c: `Documentation/spi/spidev_test.c`
+- device tree: `arch/arm/boot/dts/zynq-zc706.dts` [link](https://github.com/imrickysu/linux-xlnx/blob/spidev_example/arch/arm/boot/dts/zynq-zc706.dts)
+- defconfig: `arch/arm/configs/xilinx_zynq_spi_defconfig` [link](https://github.com/imrickysu/linux-xlnx/blob/spidev_example/arch/arm/configs/xilinx_zynq_spi_defconfig)
+- spidev_test.c: `Documentation/spi/spidev_test.c` [link](https://github.com/imrickysu/linux-xlnx/blob/spidev_example/Documentation/spi/spidev_test.c)
 
 ## Reproduce Steps
 
